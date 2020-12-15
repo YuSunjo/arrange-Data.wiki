@@ -1,1 +1,1 @@
-Welcome to the arrange-Data wiki!
+👉 옆에 페이지들을 이용해 주세요
