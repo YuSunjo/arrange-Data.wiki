@@ -3,6 +3,7 @@ import  =>                    export default
 
 
 #### 단축키(rfce rcc)
+#### useRef, useState, useEffect, useMemo, useCallback, useReducer - createContext 
 * [react_hook](https://github.com/YuSunjo/react_hook)
 * [React TodoList](https://www.youtube.com/playlist?list=PLyjjOwsFAe8J9tqYqO_y7Fr6FTSncZQZI)
 * import React from 'react' 
