@@ -11,3 +11,11 @@ import  =>                    export default
 * const {memo} = React;       ==> import React ,{memo} from 'react'
 * memo 는 state,props가 바뀔 때만 랜더링 -> 성능 최적화에 필요
 * const Try = memo( () => {})    => memo 위치
+
+
+#### 개발의 일관성 
+
+* eslint
+* eslint-plugin-import
+* eslint-plugin-react
+* eslint-plugin-react-hooks
