@@ -19,3 +19,6 @@ import  =>                    export default
 * eslint-plugin-import
 * eslint-plugin-react
 * eslint-plugin-react-hooks
+
+
+#### redux 
