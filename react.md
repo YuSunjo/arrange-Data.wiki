@@ -22,3 +22,4 @@ import  =>                    export default
 
 
 #### redux 
+![image](https://user-images.githubusercontent.com/67853463/102707316-38052900-42dd-11eb-860a-57d1036b7feb.png)
