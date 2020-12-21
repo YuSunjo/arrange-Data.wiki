@@ -44,7 +44,48 @@
 
 ---------------------------------------실전-------------------------------------------------------------------------
 #### Nodejs 관련 Dockerfile
-* 
+* FROM node:10
+* RUN npm install
+* CMD ["node", "server.js"]          
+* ==> node관련 실행 할 때 위처럼만 적어주면 package.json이 없다고 나옴 => node base Image에는 package.json이 없기 때문에 
+
+* FROM node:10
+* COPY package.json ./             --로컬에 있는 package.json을 도커의 ./파일에 복사해준다.
+* RUN npm install
+* CMD ["node", "server.js"]     
+
+* FROM node:10
+* COPY ./ ./             --로컬에 있는 파일들을 도커의 ./파일에 복사해준다.
+* RUN npm install
+* CMD ["node", "server.js"]   
+* ==> 이렇게 생성한 이미지로는 웹에서 접근이 불가능 ==> 포트맵핑이 필요함
+
+* docker run -p 5000 : 8080 <이미지 이름>      5000: 로컬호스트 네트워크 8080: 컨테이너 안의 포트 (server.js의 포트)
+
+* FROM node:10
+* WORKDIR /usr/src/app   --루트 디렉토리가 너무 더러워지기 때문에 app을 위한 폴더를 따로 만들어줌
+* COPY ./ ./         
+* RUN npm install
+* CMD ["node", "server.js"] 
+
+#### 변경된 부분을 바로 바꿔주기    --이미지 빌드하고 코드가 바뀌면 이미지를 다시 빌드해야하는 문제가 있다. 
+* FROM node:10
+* WORKDIR /usr/src/app 
+* COPY package.json ./         
+* RUN npm install                           --package.json을 따로 해주는 이유: 종속성이 바뀌지 않았으면 다시 npm install 할 이유가 없다!!
+* COPY ./ ./                                --소스코드를 변경해도 종속성 다운 받았던것은 그대로기 때문에 캐시로 가져다가 쓴다. 
+* CMD ["node", "server.js"] 
+
+#### docker volumes
+
+
+
+
+
+
+
+
+
 
 
 
