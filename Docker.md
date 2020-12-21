@@ -76,7 +76,12 @@
 * COPY ./ ./                                --소스코드를 변경해도 종속성 다운 받았던것은 그대로기 때문에 캐시로 가져다가 쓴다. 
 * CMD ["node", "server.js"] 
 
-#### docker volumes
+#### docker volumes  -- 이전까지는 copy로 복사를 해왔으면 volume은 도커 컨테이너에서 로컬을 참조한다. 
+* docker run -p 5000:8000 -v/usr/src/app/node_modules -v$(pwd):/usr/src/app <이미지아이디>   ==> usr/src/app은 WORKDIR 이랑 똑같게.
+* -v/usr/src/app/node_modules   ==> 호스트 디렉토리에 node_modules가 없기에 컨테이너에 맵핑을 하지 말라고 하는 것
+* 맥: -v$(pwd):/usr/src/app  윈도우: -v %cd%:/usr/src/app        ==> pwd 경로에 있는 디렉토리 혹은 파일을 /usr/src/app 경로에서 참조   
+
+#### docker compose   
 
 
 
