@@ -81,7 +81,20 @@
 * -v/usr/src/app/node_modules   ==> 호스트 디렉토리에 node_modules가 없기에 컨테이너에 맵핑을 하지 말라고 하는 것
 * 맥: -v$(pwd):/usr/src/app  윈도우: -v %cd%:/usr/src/app        ==> pwd 경로에 있는 디렉토리 혹은 파일을 /usr/src/app 경로에서 참조   
 
-#### docker compose   
+#### docker compose   ==> 다중 컨테이너간에 통신 할 수 있게 해줌   
+#### docker-compose.yml    ==> 띄어쓰기 조심!!
+![image](https://user-images.githubusercontent.com/67853463/102890831-7434b700-44a0-11eb-8629-d2a7effef5be.png)
+* docker-compose up           ==> 이미지가 없을 때 이미지를 빌드하고 컨테이너 시작 
+* docker-compose up --bulid   ==> 이미지가 있든 없든 이미지를 빌드하고 컨테이너 시작  ==> 코드 수정하고 많이 사용
+* docker-compose down
+* docker-compose up -d --build
+
+----------------------------------------docker로 react ------------------------------------------
+* docker를 쓰려면 build를 해놔야 한다. 
+* Dockerfile.dev 와 Dockerfile로 나눠서 하는게 좋다. 
+* Dockerfile.dev를 써서 docker build ./ 하면 애러남  => docker build -f Dockerfile.dev ./  로 줘야한다. 
+
+    
 
 
 
