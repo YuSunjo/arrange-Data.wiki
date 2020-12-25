@@ -83,18 +83,45 @@
 
 #### docker compose   ==> 다중 컨테이너간에 통신 할 수 있게 해줌   
 #### docker-compose.yml    ==> 띄어쓰기 조심!!
-![image](https://user-images.githubusercontent.com/67853463/102890831-7434b700-44a0-11eb-8629-d2a7effef5be.png)
+<img src="https://user-images.githubusercontent.com/67853463/102890831-7434b700-44a0-11eb-8629-d2a7effef5be.png" width="300" height="300"/>
+
 * docker-compose up           ==> 이미지가 없을 때 이미지를 빌드하고 컨테이너 시작 
 * docker-compose up --bulid   ==> 이미지가 있든 없든 이미지를 빌드하고 컨테이너 시작  ==> 코드 수정하고 많이 사용
 * docker-compose down
 * docker-compose up -d --build
 
 ----------------------------------------docker로 react ------------------------------------------
+[docker-react-app](https://github.com/YuSunjo/docker-react-app)
 * docker를 쓰려면 build를 해놔야 한다. 
 * Dockerfile.dev 와 Dockerfile로 나눠서 하는게 좋다. 
 * Dockerfile.dev를 써서 docker build ./ 하면 애러남  => docker build -f Dockerfile.dev ./  로 줘야한다. 
+* 실행
+* docker build -f Dockerfile.dev -t tnswh2023/docker-react-app ./  
+* docker run -it -p 3000:3000 tnswh2023/docker-react-app
+#### volume으로 실행
+* docker run -it -p 3000:3000 -v /usr/src/app/node_modules -v $(pwd):/usr/src/app tnswh2023/docker-react-app
+* 문제점: 명령어가 너무 길다.
+#### compose로 실행
+* docker-compose.yml 파일 생성
+<img src="https://user-images.githubusercontent.com/67853463/103124663-cf96bd00-46cb-11eb-8bc5-de66e61cfd94.png" width="150" height="150" />
+<img src="https://user-images.githubusercontent.com/67853463/103125128-82b3e600-46cd-11eb-8258-b7fe525e15f5.png" width="300" height="300" />
 
-    
+* docker-compose up 으로 실행 
+
+#### 도커환경에서 react test 
+* docker run -it tnswh2023/docker-react-app npm run test   => 코드를 변경하면 바뀌지가 않음 ==> volume을 사용할 수 있게 compose에 추가
+<img src="https://user-images.githubusercontent.com/67853463/103125515-a88dba80-46ce-11eb-882c-bfceb1f3f48b.png" width="150" height="150" />
+
+#### nginx   -- 80번이 기본 포트
+* 개발서버에는 개발에 도움을 주는 많은 기능들이 있음(무거움) - 운영서버 개발서버에서 필요없는 것들 버리고 운영서버에 필요한게 있음
+<img src="https://user-images.githubusercontent.com/67853463/103126089-85fca100-46d0-11eb-8867-8fd348e5e5ad.png" width="150" height="150" />
+<img src="https://user-images.githubusercontent.com/67853463/103126127-a6c4f680-46d0-11eb-813b-63ca0bd1ce2c.png" width="150" height="150" />
+
+* [dockerhub 공식 nginx 참고](https://hub.docker.com/_/nginx)
+* docker build ./
+* docker run -p 8080:80 tnswh2023/docker-react-app     --기본 포트 80 
+
+
 
 
 
