@@ -116,6 +116,8 @@
 * 개발서버에는 개발에 도움을 주는 많은 기능들이 있음(무거움) - 운영서버 개발서버에서 필요없는 것들 버리고 운영서버에 필요한게 있음
 <img src="https://user-images.githubusercontent.com/67853463/103126089-85fca100-46d0-11eb-8867-8fd348e5e5ad.png" width="150" height="150" />
 <img src="https://user-images.githubusercontent.com/67853463/103126127-a6c4f680-46d0-11eb-813b-63ca0bd1ce2c.png" width="150" height="150" />
+<img src="https://user-images.githubusercontent.com/67853463/103129626-ce21c080-46dc-11eb-80ba-9e927dd3d1e0.png" width="300" height="150" />
+* nginx 포트 맵핑까지!!
 
 * [dockerhub 공식 nginx 참고](https://hub.docker.com/_/nginx)
 * docker build ./
@@ -123,12 +125,28 @@
 
 --------------------------------------------travis ci-----------------------------------------
 * .travis.yml 파일 작성 
-<img src="https://user-images.githubusercontent.com/67853463/103127412-0e7d4080-46d5-11eb-9738-365a139a2ff0.png" width="150" height="150" />
-<img src="https://user-images.githubusercontent.com/67853463/103127525-792e7c00-46d5-11eb-8635-3ab27fe34319.png" width="150" height="150" />
+<img src="https://user-images.githubusercontent.com/67853463/103127412-0e7d4080-46d5-11eb-9738-365a139a2ff0.png" width="300" height="150" />
+<img src="https://user-images.githubusercontent.com/67853463/103127525-792e7c00-46d5-11eb-8635-3ab27fe34319.png" width="300" height="150" />
 
 * 배포 부분 추가된 travis.yml 설정 코드 
-<img src="https://user-images.githubusercontent.com/67853463/103128683-9ebd8480-46d9-11eb-93ce-6aff0f4e3ce5.png" width="150" height="150" /> 
+<img src="https://user-images.githubusercontent.com/67853463/103128683-9ebd8480-46d9-11eb-93ce-6aff0f4e3ce5.png" width="300" height="150" /> 
+<img src="https://user-images.githubusercontent.com/67853463/103129469-39b75e00-46dc-11eb-89d5-2b2e90a9fb84.png" width="300" height="150" />
+* 띄어쓰기 조심!
 * bucket_name  ==> travis ci에서 가지고 있는 파일을 압축해서 s3에 보내기 때문에 써줌 
+
+#### elastic beanstalk 
+#### aws IAM
+* 사용자 추가
+* 프로그래밍 방식 엑세스  => 엑세스 키,비밀 엑세스 키를 줌 
+* 기존 정책 - elastic beanstal full access    
+* 비밀 엑세스키, 엑세스 키는 .travis.yml에 쓰면 안되고 travis 웹사이트에서 설정하기
+
+* more option -> setting -> environment varialbles 
+* AWS_ACCESS_KEY
+* AWS_SECRET_ACCESS_KEY
+* 이것을 .travis.yml에 추가해주기  
+* 마지막으로 dockerfile에 nginx의 포트맵핑까지 해줘야함!! 
+
 
 
 
