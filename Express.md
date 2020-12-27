@@ -3,3 +3,5 @@
 [express routes 기본 설정](https://github.com/YuSunjo/bit_project_hyodol)
 
 [template engine 설정](https://github.com/YuSunjo/bit_project_hyodol)
+
+[sequlize](#)
