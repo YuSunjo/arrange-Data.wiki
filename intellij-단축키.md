@@ -15,3 +15,6 @@ ctrl + shift + T
 
 최근에 사용했던 파일들 목록
 ctrl + E
+
+refactor 
+ctrl + alt + shift + T
