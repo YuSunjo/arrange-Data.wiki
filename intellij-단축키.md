@@ -13,3 +13,5 @@ Win/Linux: Ctrl + Alt + v
 Test 메서드 만들어주기 
 ctrl + shift + T
 
+최근에 사용했던 파일들 목록
+ctrl + E
