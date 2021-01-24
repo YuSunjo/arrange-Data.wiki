@@ -1,3 +1,5 @@
+[이모지](https://fontawesome.com/icons?d=gallery&c=emoji)
+
 require => 노드에서의 모듈     module.exports<br>
 import  =>                    export default
 
