@@ -1,3 +1,16 @@
+프론트 개발시
+* css파일은 하나로 통합해서 공통으로 사용합니다
+* 되도록이면 css파일보다 styled-components를 사용해주세요
+* 현재 js파일 하나에 css가 각각 따로 있는데 styled-components로 js파일 하나에 합쳐서 옮겨주세요
+* 보여지는부분이나 컴포넌트관련 파일의 경우 파일명을 jsx로 변경해주세요
+* 노드버전은 12.14.0버전으로 맞춰주세요
+* 인라인스타일은 특수한 상황이 아닌 이상은 사용을 자제해주세요 
+* (자체 렌더링시 한번 더 스타일 객체를 생성해서 성능이 저하됩니다)
+* Ex) <div style={{marginLeft: ‘80px’}} /> <- 이거가 인라인스타일임
+* prettier은 되도록이면 건드리지마세요
+* vscode 단축키에 익숙해지면 개발속도가 빨라집니다
+* 함수 구현하실 때는 arrow function으로 통합합시다
+
 [이모지](https://fontawesome.com/icons?d=gallery&c=emoji)
 
 require => 노드에서의 모듈     module.exports<br>
