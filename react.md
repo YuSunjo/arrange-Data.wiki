@@ -11,6 +11,8 @@
 * vscode 단축키에 익숙해지면 개발속도가 빨라집니다
 * 함수 구현하실 때는 arrow function으로 통합합시다
 
+디자인 툴 - 피그마, 제플린
+
 [이모지](https://fontawesome.com/icons?d=gallery&c=emoji)
 
 require => 노드에서의 모듈     module.exports<br>
