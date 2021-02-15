@@ -1,3 +1,5 @@
+[mavenRepository](https://mvnrepository.com/)
+
 ## mysql setting
 
 1. build.gradle 의존성 설정
